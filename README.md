@@ -8,6 +8,11 @@
   </a>
 </p>
 
+<h1 align="center">
+  Hi there, I'm Abdul
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="45" />
+</h1>
+
 <!-- Profile views counter -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abduldepllc-creator&color=blueviolet&style=for-the-badge&label=Profile+Views" />
